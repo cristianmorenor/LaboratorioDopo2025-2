@@ -1,0 +1,73 @@
+Project documentation
+<---- javadoc command: ---->
+javadoc
+-sourcepath
+/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance
+-source
+21
+-classpath
+/Applications/BlueJ.app/Contents/Java/bluejcore.jar:/Applications/BlueJ.app/Contents/Java/javafx-graphics-23.0.2-mac-aarch64.jar:/Applications/BlueJ.app/Contents/Java/javafx-base-23.0.2-mac-aarch64.jar:/Applications/BlueJ.app/Contents/Java/javafx-web-23.0.2-mac-aarch64.jar:/Applications/BlueJ.app/Contents/Java/javafx-controls-23.0.2-mac-aarch64.jar:/Applications/BlueJ.app/Contents/Java/javafx-swing-23.0.2-mac-aarch64.jar:/Applications/BlueJ.app/Contents/Java/javafx-fxml-23.0.2-mac-aarch64.jar:/Applications/BlueJ.app/Contents/Java/javafx-media-23.0.2-mac-aarch64.jar:/Applications/BlueJ.app/Contents/Java/junit-4.12.jar:/Applications/BlueJ.app/Contents/Java/junit-jupiter-params-5.5.2.jar:/Applications/BlueJ.app/Contents/Java/junit-jupiter-api-5.5.2.jar:/Applications/BlueJ.app/Contents/Java/junit-jupiter-engine-5.5.2.jar:/Applications/BlueJ.app/Contents/Java/junit-platform-suite-api-1.5.2.jar:/Applications/BlueJ.app/Contents/Java/junit-vintage-engine-5.5.2.jar:/Applications/BlueJ.app/Contents/Java/junit-jupiter-5.5.2.jar:/Applications/BlueJ.app/Contents/Java/junit-platform-engine-1.5.2.jar:/Applications/BlueJ.app/Contents/Java/junit-platform-launcher-1.5.2.jar:/Applications/BlueJ.app/Contents/Java/junit-platform-commons-1.5.2.jar:/Applications/BlueJ.app/Contents/Java/hamcrest-core-1.3.jar:/Applications/BlueJ.app/Contents/Java/opentest4j-1.2.0.jar:/Applications/BlueJ.app/Contents/Java/lang-stride.jar:/Applications/BlueJ.app/Contents/Java/javafx/javafx.base.jar:/Applications/BlueJ.app/Contents/Java/javafx/javafx.controls.jar:/Applications/BlueJ.app/Contents/Java/javafx/javafx.fxml.jar:/Applications/BlueJ.app/Contents/Java/javafx/javafx.graphics.jar:/Applications/BlueJ.app/Contents/Java/javafx/javafx.media.jar:/Applications/BlueJ.app/Contents/Java/javafx/javafx.properties.jar:/Applications/BlueJ.app/Contents/Java/javafx/javafx.swing.jar:/Applications/BlueJ.app/Contents/Java/javafx/javafx.web.jar:/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance
+-d
+/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc
+-encoding
+UTF-8
+-charset
+UTF-8
+-doctitle
+shapes-copyMorenoRubianoAvance
+-windowtitle
+shapes-copyMorenoRubianoAvance
+-author
+-version
+-nodeprecated
+-package
+-Xdoclint:none
+-link
+https://docs.oracle.com/en/java/javase/21/docs/api/
+/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Circle.java
+/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Canvas.java
+/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Triangle.java
+/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Rectangle.java
+<---- end of javadoc command ---->
+Loading source file /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Circle.java...
+Loading source file /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Canvas.java...
+Loading source file /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Triangle.java...
+Loading source file /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Rectangle.java...
+Constructing Javadoc information...
+Building index for all the packages and classes...
+Standard Doclet version 21.0.6+7-LTS
+Building tree for all the packages and classes...
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/Canvas.html...
+/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Canvas.java:114: warning: @param argument "newColour" is not a parameter name.
+     * @param  newColour   the new colour for the foreground of the Canvas 
+       ^
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/Circle.html...
+/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Circle.java:196: warning: @param argument "color" is not a parameter name.
+     * @param color the new color. Valid colors are "red", "yellow", "blue", "green",
+       ^
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/Rectangle.html...
+/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Rectangle.java:143: warning: @param argument "newWidht" is not a parameter name.
+     * @param newWidht the new width in pixels. newWidth must be >=0.
+       ^
+/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Rectangle.java:154: warning: @param argument "color" is not a parameter name.
+     * @param color the new color. Valid colors are "red", "yellow", "blue", "green",
+       ^
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/Triangle.html...
+/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Triangle.java:140: warning: @param argument "newWidht" is not a parameter name.
+     * @param newWidht the new width in pixels. newWidht must be >=0.
+       ^
+/Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/Triangle.java:151: warning: @param argument "color" is not a parameter name.
+     * @param color the new color. Valid colors are "red", "yellow", "blue", "green",
+       ^
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/package-summary.html...
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/package-tree.html...
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/constant-values.html...
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/overview-tree.html...
+Building index for all classes...
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/allclasses-index.html...
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/allpackages-index.html...
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/index-all.html...
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/search.html...
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/index.html...
+Generating /Users/crissant/Downloads/shapes-copyMorenoRubianoAvance/doc/help-doc.html...
+6 warnings
